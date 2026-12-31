@@ -1,0 +1,18 @@
+BR_ID,Req_ID,Requirement_Name,User_Story,GitHub_Issue,Module,Test_Case_ID,Milestone,Priority,Status
+BR-01,FR-01,Dang ky va Dang nhap tai khoan,US-01,#1,Auth Module,"TC-01, TC-02",Sprint 1,Must-Have,Approved
+BR-01,FR-02,Quan ly ho so ca nhan & Wishlist,US-02,#2,User Profile Module,TC-03,Sprint 1,Should-Have,Approved
+BR-01,FR-03,Tim kiem va Loc tour,US-03,#3,Tour Catalog & Search,"TC-04, TC-05",Sprint 2,Must-Have,Approved
+BR-01,FR-04,Xem chi tiet tour,US-04,#4,Tour Detail Page,TC-06,Sprint 2,Must-Have,Approved
+"BR-01, BR-02",FR-05,Dat tour truc tuyen,US-05,#5,Booking Engine,"TC-07, TC-08",Sprint 3,Must-Have,In-Progress
+"BR-01, BR-02",FR-06,Thanh toan truc tuyen,US-06,#6,Payment Gateway,"TC-09, TC-10",Sprint 3,Must-Have,Proposed
+BR-02,FR-07,Gui xac nhan & Lich su don,US-06,#6,Notification & Order,TC-11,Sprint 3,Must-Have,Proposed
+BR-03,FR-08,Danh gia & Nhan xet tour,US-07,#7,Review Module,TC-12,Sprint 3,Should-Have,Proposed
+"BR-02, BR-04",FR-09,Quan ly Tour (Admin),US-08,#8,Admin Tour CRUD,TC-13,Sprint 4,Must-Have,Proposed
+BR-04,FR-10,Quan ly Don dat tour (Admin),US-09,#9,Admin Order Mgmt,TC-14,Sprint 4,Must-Have,Proposed
+BR-04,FR-11,Bao cao & Thong ke doanh thu,US-09,#9,Admin Analytics,TC-15,Sprint 4,Should-Have,Proposed
+BR-01,FR-12,Ho tro truc tuyen / Custom Tour,-,#10,Support Form,TC-16,Sprint 4,Could-Have,Proposed
+BR-01,NFR-01,Hieu nang tai trang <= 2s,-,#11,Performance / Cache,TC-17,Sprint 4,Must-Have,Approved
+BR-02,NFR-02,Bao mat HTTPS & OWASP,US-10,#10,Security Layer,TC-18,Sprint 4,Must-Have,Approved
+BR-02,NFR-05,Chong Overbooking (Concurrency),US-10,#10,DB Transaction Lock,TC-19,Sprint 4,Must-Have,Approved
+BR-01,CR-01,Ap dung ma giam gia (Voucher),-,#12,Booking & Payment,TC-20,Sprint 4,Should-Have,Approved
+BR-02,CR-02,Huy tour & Hoan tien theo ngay,-,#13,Booking & Refund,TC-21,Sprint 4,Should-Have,Under Review
